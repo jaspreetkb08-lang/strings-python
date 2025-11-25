@@ -1,0 +1,69 @@
+'''Input a string and count vowels, consonants, digits, and spaces.'''
+sentence=input("enter a sentence  ")
+vowels=0
+consonants=0 
+digit=0
+spaces=0
+for ch in sentence:
+    if ch.lower() in "aeiou":
+        vowels += 1
+    elif ch.isalpha():
+        consonants += 1
+    elif ch.isdigit():
+        digit += 1
+    elif ch.isspace():
+        spaces += 1
+
+print("Vowels:", vowels)
+print("Consonants:", consonants)
+print("Digits:", digit)
+print("Spaces:", spaces)
+
+'''Check if a given string is a palindrome.'''
+string = input("Enter a string: ")
+
+if string == string[::-1]:
+    print("It is a palindrome")
+else:
+    print("It is not a palindrome")
+
+'''Replace all spaces in a sentence with -.'''
+sentence =input("enter a sentence ")
+result= sentence.replace(" ","-")
+print(result)
+
+'''Print characters at even index positions'''
+input_string = input("Enter a string: ")
+even_index_chars = input_string[0::2]
+print("Characters at even index positions:", even_index_chars)
+
+'''Input a sentence and print each word on a new line'''
+sentence = input("Enter a sentence: ")
+words = sentence.split()
+for word in words:
+    print(word)
+
+'''Count occurrences of a specific character in a string.'''
+input_string = input("Enter a string: ")
+char_to_count = input("Enter the character to count: ")
+count = input_string.count(char_to_count)
+print(f"The character '{char_to_count}' occurs {count} times in the string.")
+
+'''Find the longest word in a sentence.'''
+sentence = input("Enter a sentence: ")
+words = sentence.split() # split sentence nu alg alg kar ke list me daal deta hai
+longest_word = max(words, key=len) 
+print("The longest word is:", longest_word)
+
+'''Remove duplicate characters from a string.'''
+def remove_duplicates(s):
+    result = ""
+    seen = set()
+    for char in s:
+        if char not in seen:
+            result += char
+            seen.add(char)
+    return result
+input_string = input("Enter a string: ")
+output_string = remove_duplicates(input_string)
+print("String after removing duplicates:", output_string)
